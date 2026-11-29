@@ -1,35 +1,42 @@
 # dotfiles
 
-Personal development environment configurations for editors and command-line tools.
+Personal dotfiles for shell, terminal, editor, and CLI tools.
 
 ## Structure
 
 ```text
 dotfiles/
-└── config/
-    ├── ruff/
-    │   └── ruff.toml
-    └── zed/
-        ├── keymap.json
-        └── settings.json
+├── config/
+│   ├── bat/
+│   │   ├── config
+│   │   └── tokyonight_night.tmTheme
+│   ├── ghostty/
+│   │   └── config
+│   ├── oh-my-posh/
+│   │   └── tokyonight_night.omp.json
+│   ├── ruff/
+│   │   └── ruff.toml
+│   ├── zed/
+│   │   ├── keymap.json
+│   │   └── settings.json
+│   └── zsh/
+│       ├── .zshenv
+│       └── .zshrc
+└── install.sh
 ```
 
 ## Setup
 
-Clone the repository and create symbolic links to place the configuration files under `~/.config`:
+Clone the repository and run the installation script (for Ubuntu/Debian-based distributions):
 
 ```bash
-# Clone the repository
 git clone git@github.com:LucasKiraly/dotfiles.git
-
-# Set repository path
-REPO_DIR="$PWD/dotfiles"
-
-# Create configuration directories
-mkdir -p ~/.config/zed ~/.config/ruff
-
-# Link configuration files
-ln -sfn "$REPO_DIR/config/zed/keymap.json" ~/.config/zed/keymap.json
-ln -sfn "$REPO_DIR/config/zed/settings.json" ~/.config/zed/settings.json
-ln -sfn "$REPO_DIR/config/ruff/ruff.toml" ~/.config/ruff/ruff.toml
+cd dotfiles
+./install.sh
 ```
+
+The script is idempotent and handles:
+
+- Installing system packages, apps (`ghostty`, `zed`, `oh-my-posh`, `uv`, `ruff`, `ty`, `npx`), and fonts (`JetBrains Mono`, `IBM Plex Sans`, and `JetBrainsMono Nerd Font`).
+- Creating the required directories and symlinks under `~` and `~/.config`.
+- Rebuilding the `bat` theme cache and setting `zsh` as the default shell.
