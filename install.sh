@@ -103,16 +103,6 @@ else
   log_info "uv"
 fi
 
-# Python linter and type checker installed globally via uv
-for tool in ruff ty; do
-  if command -v "$tool" >/dev/null 2>&1; then
-    log_skip "$tool"
-  else
-    uv tool install "$tool"
-    log_info "$tool"
-  fi
-done
-
 
 # =============================================================================
 # FONTS
