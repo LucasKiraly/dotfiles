@@ -98,8 +98,8 @@ bindkey '^[OB' down-line-or-beginning-search
 # PROMPT
 # =============================================================================
 
-# Oh My Posh with the Tokyo Night Storm theme
-eval "$(oh-my-posh init zsh --config "$HOME/.config/oh-my-posh/tokyonight_storm.omp.json")"
+# Oh My Posh with the Tokyo Night theme
+eval "$(oh-my-posh init zsh --config "$HOME/.config/oh-my-posh/tokyonight_night.omp.json")"
 
 
 # =============================================================================
