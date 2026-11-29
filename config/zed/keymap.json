@@ -2,23 +2,35 @@
   {
     "context": "Workspace",
     "bindings": {
-      "alt-super-j": "terminal_panel::Toggle",
-      "ctrl-super-j": "workspace::NewTerminal",
-      "alt-super-k": "agent::Toggle",
-      "ctrl-super-k": "agent::NewThread",
-      "alt-super-l": "multi_workspace::ToggleWorkspaceSidebar",
-      "ctrl-super-l": "agents_sidebar::ToggleThreadHistory"
+      // Terminal
+      "alt-s": "terminal_panel::Toggle",
+      "alt-shift-s": "workspace::NewTerminal",
+
+      // Agent
+      "alt-p": "agent::Toggle",
+      "alt-shift-p": "agent::NewThread",
+
+      // Sidebars
+      "alt-m": "multi_workspace::ToggleWorkspaceSidebar",
+      "alt-h": "agents_sidebar::ToggleThreadHistory",
+
+      // Pane focus
+      "alt-left": "workspace::ActivatePaneLeft",
+      "alt-right": "workspace::ActivatePaneRight"
     }
   },
   {
     "context": "Editor",
     "bindings": {
+      // Paragraph navigation
       "ctrl-up": "editor::MoveToStartOfParagraph",
       "ctrl-down": "editor::MoveToEndOfParagraph",
 
+      // Line selection
       "alt-shift-left": "editor::SelectToBeginningOfLine",
       "alt-shift-right": "editor::SelectToEndOfLine",
 
+      // Word & syntax selection
       "ctrl-shift-left": "editor::SelectToPreviousWordStart",
       "ctrl-shift-right": "editor::SelectToNextWordEnd",
       "ctrl-shift-up": "editor::SelectLargerSyntaxNode",
