@@ -4,7 +4,7 @@
   "final_space": true,
   "console_title_template": " {{ .Folder }} :: {{if .Root}}Admin{{end}}",
   "palette": {
-    "main-bg": "#24283b",
+    "main-bg": "#1a1b26",
     "terminal-red": "#f7768e",
     "pistachio-green": "#9ece6a",
     "terminal-green": "#73daca",
