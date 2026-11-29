@@ -1,0 +1,67 @@
+# =============================================================================
+# APPEARANCE & TYPOGRAPHY
+# =============================================================================
+
+# Color scheme and minimum contrast ratio for readability
+theme = TokyoNight Night
+minimum-contrast = 2.5
+
+# Terminal and titlebar fonts matching Zed
+font-family = JetBrains Mono
+font-size = 18
+window-title-font-family = IBM Plex Sans
+
+
+# =============================================================================
+# WINDOW & LAYOUT
+# =============================================================================
+
+# Initial window dimensions in cells
+window-width = 132
+window-height = 28
+
+# Inner window padding with balanced leftover spacing
+window-padding-x = 12
+window-padding-y = 10
+window-padding-balance = true
+
+# Hide scrollbar and resize size overlay
+scrollbar = never
+resize-overlay = never
+
+
+# =============================================================================
+# TABS & GTK
+# =============================================================================
+
+# Match window chrome to Ghostty theme with a flat integrated tab bar
+window-theme = ghostty
+gtk-titlebar-style = tabs
+gtk-tabs-location = top
+window-show-tab-bar = auto
+gtk-toolbar-style = flat
+
+# Hide titlebar when maximized
+gtk-titlebar-hide-when-maximized = true
+
+# Share a single process across windows for faster startup
+gtk-single-instance = true
+
+
+# =============================================================================
+# CURSOR & BEHAVIOR
+# =============================================================================
+
+# Blinking bar cursor, preserved across shell prompts
+cursor-style = bar
+cursor-style-blink = true
+shell-integration-features = no-cursor
+
+# Hide mouse pointer while typing
+mouse-hide-while-typing = true
+
+# Copy selected text directly to the system clipboard
+copy-on-select = clipboard
+
+# Close tabs and windows without confirmation prompts
+confirm-close-surface = false
