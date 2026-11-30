@@ -2,8 +2,9 @@
 # APPEARANCE & TYPOGRAPHY
 # =============================================================================
 
-# Color scheme and minimum contrast ratio for readability
-theme = TokyoNight Night
+# Color scheme, background opacity, and minimum contrast ratio
+theme = Everforest Dark Med
+background-opacity = 0.80
 minimum-contrast = 2.5
 
 # Terminal and titlebar fonts matching Zed

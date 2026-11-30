@@ -10,7 +10,7 @@
   },
 
   // Appearance & Typography
-  "theme": "Tokyo Night",
+  "theme": "Everforest Dark Medium (blur)",
   "ui_font_family": "IBM Plex Sans",
   "ui_font_size": 23.0,
   "buffer_font_family": "JetBrains Mono",

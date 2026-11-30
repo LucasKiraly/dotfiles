@@ -147,17 +147,17 @@ link_file "$REPO_DIR/config/zsh/.zshrc" "$HOME/.zshrc"
 
 # bat
 link_file "$REPO_DIR/config/bat/config" "$HOME/.config/bat/config"
-link_file \
-  "$REPO_DIR/config/bat/tokyonight_night.tmTheme" \
-  "$HOME/.config/bat/themes/tokyonight_night.tmTheme"
+for theme in "$REPO_DIR"/config/bat/*.tmTheme; do
+  link_file "$theme" "$HOME/.config/bat/themes/$(basename "$theme")"
+done
 
 # Ghostty
 link_file "$REPO_DIR/config/ghostty/config" "$HOME/.config/ghostty/config"
 
 # Oh My Posh
-link_file \
-  "$REPO_DIR/config/oh-my-posh/tokyonight_night.omp.json" \
-  "$HOME/.config/oh-my-posh/tokyonight_night.omp.json"
+for theme in "$REPO_DIR"/config/oh-my-posh/*.omp.json; do
+  link_file "$theme" "$HOME/.config/oh-my-posh/$(basename "$theme")"
+done
 
 # Ruff
 link_file "$REPO_DIR/config/ruff/ruff.toml" "$HOME/.config/ruff/ruff.toml"
@@ -173,7 +173,7 @@ link_file "$REPO_DIR/config/zed/settings.json" "$HOME/.config/zed/settings.json"
 
 log_step "Running post-install steps"
 
-# Rebuild bat binary cache so the Tokyo Night theme is registered
+# Rebuild bat binary cache so custom themes are registered
 bat cache --build
 log_info "bat theme cache rebuilt"
 

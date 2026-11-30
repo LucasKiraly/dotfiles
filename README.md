@@ -9,10 +9,12 @@ dotfiles/
 ├── config/
 │   ├── bat/
 │   │   ├── config
+│   │   ├── everforest_dark_medium.tmTheme
 │   │   └── tokyonight_night.tmTheme
 │   ├── ghostty/
 │   │   └── config
 │   ├── oh-my-posh/
+│   │   ├── everforest_dark_medium.omp.json
 │   │   └── tokyonight_night.omp.json
 │   ├── ruff/
 │   │   └── ruff.toml
