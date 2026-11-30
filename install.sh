@@ -111,7 +111,7 @@ fi
 log_step "Installing Nerd Font"
 
 # JetBrainsMono Nerd Font (fallback icons for Zed's integrated terminal)
-if fc-list : family | grep -qi "JetBrainsMono Nerd Font"; then
+if grep -qi "JetBrainsMono Nerd Font" <<< "$(fc-list : family)"; then
   log_skip "JetBrainsMono Nerd Font"
 else
   oh-my-posh font install JetBrainsMono
