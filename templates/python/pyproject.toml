@@ -1,0 +1,55 @@
+[project]
+name = "..."
+version = "0.1.0"
+description = "..."
+readme = "README.md"
+requires-python = ">=..."
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "ty",
+]
+
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "CPY",    # Missing copyright notice at top of file
+    "D100",   # Missing docstring in public module
+    # Rules that conflict with the Ruff formatter
+    "W191",   # Tab indentation
+    "E111",   # Indentation with invalid multiple
+    "E114",   # Indentation with invalid multiple (comment)
+    "E117",   # Over-indented
+    "D206",   # Docstring tab indentation
+    "D300",   # Triple single quotes
+    "Q000",   # Bad quotes inline string
+    "Q001",   # Bad quotes multiline string
+    "Q002",   # Bad quotes docstring
+    "Q003",   # Avoidable escaped quote
+    "Q004",   # Unnecessary escaped quote
+    "COM812", # Missing trailing comma
+    "COM819", # Prohibited trailing comma
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = [
+    "S101",    # Allow assert in tests
+    "PLR2004", # Allow magic values in comparisons
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

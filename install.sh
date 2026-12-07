@@ -134,7 +134,6 @@ mkdir -p \
   "$HOME/.config/bat/themes" \
   "$HOME/.config/ghostty" \
   "$HOME/.config/oh-my-posh" \
-  "$HOME/.config/ruff" \
   "$HOME/.config/zed"
 
 # Debian/Ubuntu command-name compatibility symlinks
@@ -158,9 +157,6 @@ link_file "$REPO_DIR/config/ghostty/config" "$HOME/.config/ghostty/config"
 for theme in "$REPO_DIR"/config/oh-my-posh/*.omp.json; do
   link_file "$theme" "$HOME/.config/oh-my-posh/$(basename "$theme")"
 done
-
-# Ruff
-link_file "$REPO_DIR/config/ruff/ruff.toml" "$HOME/.config/ruff/ruff.toml"
 
 # Zed
 link_file "$REPO_DIR/config/zed/keymap.json" "$HOME/.config/zed/keymap.json"

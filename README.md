@@ -1,6 +1,6 @@
 # dotfiles
 
-Personal dotfiles for shell, terminal, editor, and CLI tools.
+Personal dotfiles for shell, terminal, editor, CLI tools, and project templates.
 
 ## Structure
 
@@ -16,14 +16,15 @@ dotfiles/
 │   ├── oh-my-posh/
 │   │   ├── everforest_dark_medium.omp.json
 │   │   └── tokyonight_night.omp.json
-│   ├── ruff/
-│   │   └── ruff.toml
 │   ├── zed/
 │   │   ├── keymap.json
 │   │   └── settings.json
 │   └── zsh/
 │       ├── .zshenv
 │       └── .zshrc
+├── templates/
+│   └── python/
+│       └── pyproject.toml
 └── install.sh
 ```
 
