@@ -1,9 +1,9 @@
 [project]
-name = "..."
+name = "my-project"
 version = "0.1.0"
-description = "..."
+description = "Add your description here"
 readme = "README.md"
-requires-python = ">=..."
+requires-python = ">=3.14"
 dependencies = []
 
 [dependency-groups]
@@ -13,43 +13,44 @@ dev = [
     "ty",
 ]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
 [tool.ruff]
 line-length = 79
+
+[tool.ruff.format]
+docstring-code-format = true
+indent-style = "space"
+quote-style = "double"
 
 [tool.ruff.lint]
 select = ["ALL"]
 ignore = [
+    # Project preferences
     "CPY",    # Missing copyright notice at top of file
     "D100",   # Missing docstring in public module
     # Rules that conflict with the Ruff formatter
-    "W191",   # Tab indentation
+    "COM812", # Missing trailing comma
+    "COM819", # Prohibited trailing comma
+    "D206",   # Docstring tab indentation
+    "D300",   # Triple single quotes
     "E111",   # Indentation with invalid multiple
     "E114",   # Indentation with invalid multiple (comment)
     "E117",   # Over-indented
-    "D206",   # Docstring tab indentation
-    "D300",   # Triple single quotes
     "Q000",   # Bad quotes inline string
     "Q001",   # Bad quotes multiline string
     "Q002",   # Bad quotes docstring
     "Q003",   # Avoidable escaped quote
     "Q004",   # Unnecessary escaped quote
-    "COM812", # Missing trailing comma
-    "COM819", # Prohibited trailing comma
+    "W191",   # Tab indentation
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = [
+    "PLR2004", # Allow magic values in comparisons
+    "S101",    # Allow assert in tests
 ]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
-
-[tool.ruff.lint.per-file-ignores]
-"tests/**/*.py" = [
-    "S101",    # Allow assert in tests
-    "PLR2004", # Allow magic values in comparisons
-]
-
-[tool.ruff.format]
-quote-style = "double"
-indent-style = "space"
-docstring-code-format = true
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
