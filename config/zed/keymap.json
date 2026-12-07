@@ -23,6 +23,9 @@
   {
     "context": "Editor",
     "bindings": {
+      // Documentation
+      "alt-q": "editor::Hover",
+
       // Paragraph navigation
       "ctrl-up": "editor::MoveToStartOfParagraph",
       "ctrl-down": "editor::MoveToEndOfParagraph",
