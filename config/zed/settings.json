@@ -61,16 +61,6 @@
       "default_width": 320.0
     }
   },
-  "agent_servers": {
-    "antigravity-acp": {
-      "type": "registry",
-      "default_config_options": {
-        "model": "gemini-4-neon",
-        "mode": "default",
-        "thinking_level": "medium"
-      }
-    }
-  },
 
   // Editor
   "show_wrap_guides": false,

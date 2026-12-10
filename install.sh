@@ -55,14 +55,6 @@ sudo apt-get install -y \
 
 log_info "System packages installed"
 
-# Ensure npx is available without conflicting with external Node.js installs
-if command -v npx >/dev/null 2>&1; then
-  log_skip "npx"
-else
-  sudo apt-get install -y nodejs npm
-  log_info "nodejs and npm (npx)"
-fi
-
 
 # =============================================================================
 # APPS & CLI TOOLS
@@ -101,6 +93,14 @@ if command -v uv >/dev/null 2>&1; then
 else
   curl -LsSf https://astral.sh/uv/install.sh | sh
   log_info "uv"
+fi
+
+# Antigravity CLI (agy)
+if command -v agy >/dev/null 2>&1; then
+  log_skip "agy"
+else
+  curl -fsSL https://antigravity.google/cli/install.sh | bash
+  log_info "agy"
 fi
 
 
