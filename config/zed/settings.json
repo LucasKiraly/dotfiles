@@ -66,8 +66,7 @@
       "type": "registry",
       "default_config_options": {
         "model": "gemini-4-neon",
-        "mode": "default",
-        "thinking_level": "medium"
+        "thought_level": "medium"
       }
     }
   },
